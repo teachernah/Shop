@@ -1,0 +1,10 @@
+
+<ul>
+  <%= for product <- @products do %>
+    <h1>Product ID is: <%= product.id %></h1>
+    <li><%= product.name %> - $<%= product.price %></li>
+  <% end %>
+</ul>
+<.button> 
+ Click me !
+</.button>

@@ -18,6 +18,13 @@ defmodule ShopWeb.Router do
     pipe_through :browser
 
     get "/", PageController, :home
+    get "/products", ProductController, :index
+    get "/products/slug", ProductController, :show
+
+    live "/products-live", ProductLive.Index, :index
+    live "/register", UserLive.Signup, :signup
+    live "/users/login", UserLive.Login, :login
+
   end
 
   # Other scopes may use custom stacks.
